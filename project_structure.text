@@ -1,0 +1,132 @@
+- .DS_Store
+- .eslintrc.json
+- .git
+  - COMMIT_EDITMSG
+  - HEAD
+  - config
+  - description
+  - hooks
+    - applypatch-msg.sample
+    - commit-msg.sample
+    - fsmonitor-watchman.sample
+    - post-update.sample
+    - pre-applypatch.sample
+    - pre-commit.sample
+    - pre-merge-commit.sample
+    - pre-push.sample
+    - pre-rebase.sample
+    - pre-receive.sample
+    - prepare-commit-msg.sample
+    - push-to-checkout.sample
+    - update.sample
+  - index
+  - info
+    - exclude
+  - logs
+    - HEAD
+    - refs
+      - heads
+        - main
+  - objects
+    - 02
+      - 1681f4dd1493e0d110ff856b660f69ab2dc72d
+    - 15
+      - a4e44dfd798f200d59c5a35be60fc6f6a540b3
+    - 22
+      - 631ea1173b459fd8fb0b3fc275470b0c814d69
+    - 27
+      - dfff5ec4cf882c404e0e582ee39925c7f605f9
+    - 4e
+      - 3d6a3a7bf0110da4b86ce4b3df5b6cd40cd7bd
+    - 51
+      - 74b28c565c285e3e312ec5178be64fbeca8398
+    - 52
+      - 4b13dbe174c83f3f5f4ebd2751bf0af6e71e63
+    - 54
+      - e8bf3e2a29015a45e11cdc279e06b459890d8b
+    - 71
+      - 8d6fea4835ec2d246af9800eddb7ffb276240c
+    - 74
+      - edcef492bfddb35359521d86a6a44eb51e941e
+    - 89
+      - 77c1bd123cbe4a9f7b32c63594921688275cdd
+    - 8b
+      - 8e58111e46dc1d3d7b4eb357cd74aedc4ecb0f
+    - 8f
+      - 7ef26779ec7091ee05c1e2cc0f3bb0bb419ada
+    - 96
+      - 5a1228cf6c9add1218e0adef73bb6ee230fe7f
+    - a8
+      - 43cbee09afaadbf9c8dd1477dcccf7eb56af50
+    - bf
+      - fb357a7122523ec94045523758c4b825b448ef
+    - c8
+      - 7c9b392c0200d9c9dafc444386ad3e15a85c64
+    - d2
+      - cbc0ce7765171a6e81de14f126182e2932cc6d
+      - f84222734f27b623d1c80dda3561b04d1284af
+    - d4
+      - f491e152dd0aaca7ba3ffd87ed3300955a3620
+    - d9
+      - 8b091a7aa0817e721d6ad6b5f418840c73aef4
+    - e9
+      - 211487341314d69353df27f792b21ae8a9bdca
+    - f8
+      - bcc7e5caed177cb9ecfa7c02bc9a854b8ad1ff
+    - info
+    - pack
+  - refs
+    - heads
+      - main
+    - tags
+- .gitignore
+- README.md
+- components
+  - articlePreview.tsx
+  - footer.tsx
+  - headerBottom.tsx
+  - navbar.tsx
+  - siteTitle.tsx
+- next-env.d.ts
+- next.config.js
+- package-lock.json
+- package.json
+- pages
+  - _app.tsx
+  - _document.tsx
+  - api
+    - hello.ts
+  - index.tsx
+- public
+  - .DS_Store
+  - favicon.ico
+  - images
+    - .DS_Store
+    - ajing-circle.png
+    - ajing.jpg
+    - ajing.jpg.webp
+    - chevron-double-down-green.svg
+    - chevron-double-down.svg
+    - landingFisherman.png
+    - red_mebaru.png
+    - red_mebaru_BW.png
+    - wave-haikei-1.svg
+    - wave-haikei-2.svg
+    - wave-haikei-3.svg
+    - wave-haikei-4.svg
+    - wave.svg
+    - yellowTail.webp
+  - next.svg
+  - thirteen.svg
+  - vercel.svg
+- styles
+  - Home.module.scss
+  - _variables.scss
+  - blogPreviewEven.module.scss
+  - blogPreviewOdd.module.scss
+  - footer.module.scss
+  - globals.scss
+  - headerBottom.module.scss
+  - navbar.module.scss
+  - siteTitle.module.scss
+- tsconfig.json

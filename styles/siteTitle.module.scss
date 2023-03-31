@@ -1,0 +1,36 @@
+@import 'variables';
+
+.headerFlexbox{
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 3;
+  
+    height: auto;
+    display: flex;
+    justify-content: flex-end;
+    align-content: flex-end;
+  }
+  
+  .headerTitle{
+    align-self: flex-end;
+    height: auto;
+    font-family: 'Fjalla One', sans-serif;
+    font-size: 10rem;
+    animation: animate 3s linear forwards;
+    margin-right: 5px;
+    margin-bottom: 3rem;
+  }
+
+  @keyframes animate {
+    0% { 
+      opacity: 0;
+      transform: translateY(30px);
+      color: $color-primary-red;
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+      color: $color-primary-orange;
+    }
+  }
