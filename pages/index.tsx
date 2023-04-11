@@ -2,7 +2,7 @@ import Head from 'next/head';
 import styles from '@/styles/Home.module.scss';
 import Navbar from '@/components/navbar';
 import ArticlePreview from '@/components/articlePreview';
-import SiteTitle from "@/components/siteTitle"
+import HeaderTop from "@/components/headerTop"
 import HeaderBottom from "@/components/headerBottom"
 import Footer from '@/components/footer';
 
@@ -18,12 +18,12 @@ export default function Home() {
       </Head>
       <main className={styles.haederContainer}>
         <Navbar/>
-        <SiteTitle/>  
+        <HeaderTop/>  
         <HeaderBottom/>
-      </main>ts
+      </main>
       <ArticlePreview
       id="1"
-      imageSrc="/images/ajing-circle.png"
+      imageSrc="/images/ajing.jpg.webp"
       imageAlt="photo of Aji(Horse Mackerel) fish"
       articleHeader="Going Ultra Light"
       articleSummary='Catch subtlest vibrations of Aji(horse mackerel) with specialized gears and your finesse. Ajing has been gaining popularity in Japan and other parts of Asia in recent years....'

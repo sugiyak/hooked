@@ -1,0 +1,107 @@
+@import 'variables';
+
+.flexContainer {
+    height: 100vh;
+    width: 100%;
+    max-width: 96vw;
+    background-size: cover;
+    justify-content: center;
+    
+}
+
+.card{
+    display: flex;
+    border-radius: 0 5rem 5rem 0;
+    height: 70%;
+}
+
+.articleImage {
+    flex: 1;
+    padding-left: 2rem;
+}
+
+.articleImage img {
+
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    font-family: 'Fjalla One', sans-serif;
+    border-radius: 1rem;
+}
+
+.articleBody {
+    flex: 1;
+    padding: 0 2rem 0 2rem;
+    font-size: clamp(0.7rem, 2vw, 5rem);
+    
+}
+
+.articleTitle{
+    font-family: 'Fjalla One', sans-serif;
+    font-size: clamp(1.5rem, 5vw, 8rem);
+
+}
+
+.articleSubtitle {
+	font-size: clamp(1rem, 3vw, 5rem);
+	font-weight: normal;
+	text-transform: uppercase;
+	margin-bottom: clamp(0.5rem, 2.5vw, 8rem);
+}
+
+.articleBody p:not(:last-child) {
+	margin-bottom: 1.5rem;
+}
+
+.cardButton {
+	display: inline-block;
+	text-decoration: none;
+	color: var(--body-color);
+	padding: 1rem 2.5rem;
+	margin-top: clamp(0.5rem, 3vw, 5rem);;
+	background-color: $secondary-02;
+    border-radius: 1rem;
+}
+
+.cardButton span {
+	display: inline-block;
+	transition: transform 0.25s;
+}
+
+.cardButton:hover span {
+	transform: translateX(0.75rem);
+}
+
+@media screen and (max-width: 48.25em) {
+	.card {
+		flex-direction: column;
+	}
+	.card__body {
+		padding: 2.5rem;
+	}
+	.card__button {
+		margin-top: 1.3rem;
+	}
+    .articleImage {
+        flex: 1;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+}
+
+@media screen and (max-width: 600px) {
+	.card {
+		flex-direction: column;
+	}
+	.card__body {
+		padding: 1rem !important;
+	}
+
+
+	.card__button {
+        display:block;
+		margin-top: 0;
+	}
+    
+}

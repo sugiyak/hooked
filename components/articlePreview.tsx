@@ -1,7 +1,9 @@
-import oddStyle from '@/styles/blogPreviewOdd.module.scss';
-import evenStyle from '@/styles/blogPreviewEven.module.scss';
+import styles from '@/styles/articlePreview.module.scss';
+import oddStyles from '@/styles/articlePreviewOdd.module.scss'
+import evenStyles from '@/styles/articlePreviewEven.module.scss';
 import Image from 'next/image';
 import Link from 'next/link';
+
 
 interface ArticleProps {
   id: string;
@@ -12,44 +14,37 @@ interface ArticleProps {
   articleLink: string;
   };
 
+
 function ArticlePreview(props: ArticleProps): JSX.Element {
     
-  var styles = (parseInt(props.id)%2 ===0) ? evenStyle : oddStyle;
+
+  //if article id is odd, '/images/wave-haikei-b1.svg', if it's even '/images/wave-haikei-b2.svg'
+  const oddEvenStyles = parseInt(props.id)%2 === 0 ? evenStyles : oddStyles;
+
   return (
-    <main className={styles.gridContainer} id={props.id}>
-
-      <div className={styles.blogGridBox}>
-        <div className={styles.blogHeader}>{props.articleHeader}</div>
-        <div className={styles.blogText}>{props.articleSummary}</div>
-        <Link href={props.articleLink} className={styles.blogLink}><div>Read more</div></Link>
-      </div>
-
-      <div className={styles.imageGridBox}>
-        <div className={styles.imageContainer}>
-          <Image
-          src={props.imageSrc}
-          alt={props.imageAlt}
-          height={400}
-          width={600}
+    <div className={`${styles.flexContainer} ${oddEvenStyles.flexContainer}`} id={props.id}>
+      			<article className={styles.card}>
+				<div className={styles.articleImage}>
+        <Image
+            src={props.imageSrc}
+            alt={props.imageAlt}
+            height="600"
+            width="800"
           />
-        </div>
+				</div>
+				<div className={`${styles.articleBody} ${oddEvenStyles.articleBody}`}>
+					<h2 className={styles.articleTitle}>{props.articleHeader}</h2>
+					<h3 className={styles.articleSubtitle}>Unleash your inner beast</h3>
+					<p>
+						{props.articleSummary}
+					</p>
+					<Link href={props.articleLink} className={styles.cardButton}>Read more <span>&rarr;</span></Link>
+				</div>
+			</article>
+      <div className={styles.articleImage}>
+          
       </div>
-
-      <div className={styles.nextButtonBox}>
-        <div className={styles.nextButton}>
-        <Link href="#2" scroll={false}>
-          <div>
-            <Image
-              src="/images/chevron-double-down-green.svg"
-              alt='⬇︎'
-              height={40}
-              width={40}
-            />
-          </div>
-        </Link>
-        </div>
-      </div>
-    </main>
+    </div>
   );
 }
 

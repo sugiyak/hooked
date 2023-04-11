@@ -8,7 +8,7 @@
   
     height: auto;
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
     align-content: flex-end;
   }
   
@@ -16,7 +16,7 @@
     align-self: flex-end;
     height: auto;
     font-family: 'Fjalla One', sans-serif;
-    font-size: 10rem;
+    font-size: clamp(2.3rem, 10vw, 30rem);
     animation: animate 3s linear forwards;
     margin-right: 5px;
     margin-bottom: 3rem;
@@ -26,11 +26,16 @@
     0% { 
       opacity: 0;
       transform: translateY(30px);
-      color: $color-primary-red;
+      color: $secondary-01;
+    }
+    90% {
+      opacity: 0.9;
+      transform: translateY(0);
+      color: $primary-02;
     }
     100% {
       opacity: 1;
       transform: translateY(0);
-      color: $color-primary-orange;
+      color: $secondary-03;
     }
   }

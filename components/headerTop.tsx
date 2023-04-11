@@ -1,12 +1,13 @@
-import styles from '@/styles/siteTitle.module.scss';
+import styles from '@/styles/headerTop.module.scss';
 
-
-function SiteTitle(): JSX.Element {
+function HeaderTop(): JSX.Element {
   return (
+
     <div className={styles.headerFlexbox}>
         <header className={styles.headerTitle}>HOOKED MAGAZINE</header>
+
     </div>
   );
 }
 
-export default SiteTitle;
+export default HeaderTop;
