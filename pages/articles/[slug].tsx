@@ -32,6 +32,14 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
   const { slug } = params as Params;
   const res = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/api/articleBySlug?slug=${slug}`);
   const article: Article = await res.json();
+  console.log(`getStaticProps: ${article}`)
+  if (!res.ok) {
+    console.error(`Error fetching data: ${res.statusText}`);
+  }
+
+  if (res.headers.get('Content-Type') !== 'application/json') {
+    console.error('Unexpected content type, expected JSON');
+}
 
   return {
     props: {
