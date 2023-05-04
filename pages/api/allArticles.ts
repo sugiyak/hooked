@@ -6,9 +6,10 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   const { data, error } = await supabase
     .from('Articles')
     .select('*')
+  console.log(`All articles: ${data}`)
 
   if (error) {
-    return res.status(500).json({ error: error.message });
+    return res.status(500).json(`allArticles.ts: ${ { error: error.message }}`);
   }
   
 
