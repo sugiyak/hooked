@@ -4,13 +4,13 @@
 - .gitignore
 - README.md
 - components
+  - articleDetail.tsx
   - articlePreview.tsx
   - footer.tsx
   - headerBottom.tsx
   - headerTop.tsx
   - landingPage.tsx
   - navbar.tsx
-  - navbar2.tsx
 - hooked.code-workspace
 - lib
   - database.types.ts
@@ -24,6 +24,7 @@
   - _document.tsx
   - api
     - allArticles.ts
+    - articleBySlug.ts
   - articles
     - [slug].tsx
   - index.tsx
@@ -46,6 +47,7 @@
     - wave-haikei-2.svg
     - wave-haikei-3.svg
     - wave-haikei-4.svg
+    - wave-haikei-b1-detail.svg
     - wave-haikei-b1.svg
     - wave-haikei-b2.svg
     - wave.svg
@@ -56,6 +58,7 @@
 - styles
   - Home.module.scss
   - _variables.scss
+  - articleDetail.module.scss
   - articlePreview.module.scss
   - articlePreviewEven.module.scss
   - articlePreviewOdd.module.scss
@@ -66,7 +69,6 @@
   - headerTop.module.scss
   - landingPage.module.scss
   - navbar.module.scss
-  - navbar2.module.scss
 - supabase
   - .branches
     - _current_branch

@@ -4,17 +4,28 @@ import { useRouter } from 'next/router';
 import { Article } from '../../lib/database.types';
 import { ParsedUrlQuery } from 'querystring';
 import ArticleDetail from '@/components/articleDetail';
-import styles from '@/styles/articleDetail.module.scss';
+import { supabase } from '../../lib/supabase';
 
 interface Params extends ParsedUrlQuery {
   slug: string;
 }
 
 export const getStaticPaths: GetStaticPaths = async () => {
-  const res = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/api/allArticles`);
-  const data: Article[] = await res.json();
+  const { data, error } = await supabase
+    .from('Articles')
+    .select('slug');
 
-  const paths = data.map((article) => ({
+  if (error) {
+    console.error('Error fetching articles:', error.message);
+    return {
+      paths: [],
+      fallback: 'blocking',
+    };
+  }
+
+  const articles: Article[] = data as Article[];
+
+  const paths = articles.map((article) => ({
     params: { slug: article.slug },
   }));
 
@@ -30,8 +41,18 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
   }
 
   const { slug } = params as Params;
-  const res = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/api/articleBySlug?slug=${slug}`);
-  const article: Article = await res.json();
+  const { data, error } = await supabase
+    .from('Articles')
+    .select('*')
+    .eq('slug', slug)
+    .single();
+
+  if (error) {
+    console.error('Error fetching article:', error.message);
+    return { notFound: true };
+  }
+
+  const article: Article = data as Article;
 
   return {
     props: {
@@ -54,7 +75,7 @@ const ArticlePage: React.FC<ArticlePageProps> = ({ article }) => {
 
   return (
     <div className="articleDetailBody">
-    <ArticleDetail article={article}/>
+      <ArticleDetail article={article} />
     </div>
   );
 };
