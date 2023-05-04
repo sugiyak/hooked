@@ -13,7 +13,6 @@ type ArticlePageProps = {
 
 export default function Home({ articles }: ArticlePageProps) {
 
-  console.log(articles)
 
   return (
     <>
@@ -55,14 +54,12 @@ export async function getStaticProps() {
   // You can use any data fetching library
   try {
     const res = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/api/allArticles`);
-    console.log('API response:', res);
 
     if (!res.ok) {
       throw new Error(`Failed to fetch articles. Status: ${res.status}`);
     }
 
     const articles = await res.json();
-    console.log('Parsed articles:', articles);
 
     // By returning { props: { posts } }, the Blog component
     // will receive `posts` as a prop at build time
