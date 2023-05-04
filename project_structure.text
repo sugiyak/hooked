@@ -25,6 +25,7 @@
   - api
     - allArticles.ts
   - articles
+    - [slug].tsx
   - index.tsx
 - project_structure.text
 - public

@@ -21,7 +21,7 @@ function ArticlePreview(props: ArticleProps): JSX.Element {
     
 
   //if article id is odd, '/images/wave-haikei-b1.svg', if it's even '/images/wave-haikei-b2.svg'
-  const oddEvenStyles = props.order_number +1 %2 === 0 ? evenStyles : oddStyles;
+  const oddEvenStyles = props.order_number %2 === 1 ? evenStyles : oddStyles;
 
   return (
     <div className={`${styles.flexContainer} ${oddEvenStyles.flexContainer}`} id={props.order_number.toString()}>

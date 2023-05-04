@@ -1,0 +1,64 @@
+// styles/articleDetail.module.scss
+@import 'variables';
+
+.headerContainer {
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+
+  display: grid;
+  grid-template-rows: 10% 70%;
+  text-align: center;
+}
+
+.headerImage {
+  position: relative;
+  margin-top: 2rem;
+  height: 100%;
+  flex: 1;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.headerImage::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.headerTitle,
+.articleSubtitle {
+  position: relative;
+  z-index: 1;
+}
+
+.headerTitle {
+  color: $secondary-03;
+  height: auto;
+  font-family: 'Fjalla One', sans-serif;
+  font-size: clamp(2.3rem, 10vw, 30rem);
+  animation: animate 3s linear forwards;
+  opacity: 1 !important;
+}
+
+.articleSubtitle {
+  color: $secondary-03;
+  font-size: 4vw;
+}
+
+.articleText {
+  padding: 0rem 20vw 5vw 20vw;
+  font-size: 1.4vw;
+  color: $secondary-03;
+  margin-top: 0;
+  background-color: black;
+}

@@ -7,9 +7,6 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     .from('Articles')
     .select('*')
 
-    console.log('Supabase data:', data);
-    console.log('Supabase error:', error);
-
   if (error) {
     return res.status(500).json({ error: error.message });
   }
