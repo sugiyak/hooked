@@ -56,9 +56,14 @@
 }
 
 .articleText {
-  padding: 0rem 20vw 5vw 20vw;
-  font-size: 1.4vw;
+  padding: 0rem 10vw 5vw 10vw;
+  font-size: clamp(1rem, 2vw, 5rem);
   color: $secondary-03;
   margin-top: 0;
   background-color: black;
+}
+@media screen and (min-width: 900px) {
+  .articleText {
+    padding: 0rem 20vw 5vw 20vw;
+  }
 }
