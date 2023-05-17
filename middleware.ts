@@ -2,7 +2,6 @@ import { authMiddleware } from "@clerk/nextjs";
 import { NextResponse } from 'next/server';
 
 
-
 export default authMiddleware(
     
     {
@@ -14,6 +13,7 @@ export default authMiddleware(
                   return NextResponse.redirect(signInUrl)
                 }}
         ,
+        //routes on this array are open to any users but rutes not on this array are only open to authenticated users. 
         publicRoutes: ["/", "/sign-in", "/articles/:slug*", "/auth"]
     }
     );
