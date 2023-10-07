@@ -14,7 +14,7 @@ export default authMiddleware(
                 }}
         ,
         //routes on this array are open to any users but rutes not on this array are only open to authenticated users. 
-        publicRoutes: ["/", "/sign-in", "/articles/:slug*", "/auth"]
+        publicRoutes: ["/", "/about", "/sign-in", "/articles/:slug*", "/auth"]
     }
     );
 

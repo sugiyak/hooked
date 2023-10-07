@@ -21,7 +21,7 @@ function Navbar(): JSX.Element {
           </Link>
         </li>
         <li className={styles.navItem}>
-          <Link href="/contact">
+          <Link href="/about">
             About
           </Link>
         </li>

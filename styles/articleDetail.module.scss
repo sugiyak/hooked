@@ -45,19 +45,19 @@
   color: $secondary-03;
   height: auto;
   font-family: 'Fjalla One', sans-serif;
-  font-size: clamp(2.3rem, 10vw, 30rem);
+  font-size: 3rem;
   animation: animate 3s linear forwards;
   opacity: 1 !important;
 }
 
 .articleSubtitle {
   color: $secondary-03;
-  font-size: 4vw;
+  font-size: 2rem;
 }
 
 .articleText {
   padding: 0rem 10vw 5vw 10vw;
-  font-size: clamp(1rem, 2vw, 5rem);
+  font-size: 0.8rem;
   color: $secondary-03;
   margin-top: 0;
   background-color: black;

@@ -22,7 +22,6 @@
 }
 
 .articleImage img {
-
     height: 100%;
     width: 100%;
     object-fit: cover;
@@ -32,36 +31,34 @@
 
 .articleBody {
     flex: 1;
-    padding: 0 2rem 0 2rem;
-    font-size: clamp(0.7rem, 2vw, 5rem);
-    
+    padding: 0 1rem 0 1rem;
+    font-size: 0.8rem;
 }
 
 
 
 .articleTitle{
     font-family: 'Fjalla One', sans-serif;
-    font-size: clamp(1.5rem, 4.4vw, 8rem);
-
+    font-size: 2rem;
 }
 
 .articleSubtitle {
-	font-size: clamp(1rem, 2.5vw, 5rem);
+	font-size: min(max(1rem, 4vw), 22px);
 	font-weight: normal;
 	text-transform: uppercase;
-	margin-bottom: clamp(0.5rem, 2.5vw, 8rem);
+	margin-bottom: 0.5rem;
 }
 
 .articleBody p:not(:last-child) {
-	margin-bottom: 1.2rem;
+	margin-bottom: 0.5rem;
 }
 
 .cardButton {
 	display: inline-block;
 	text-decoration: none;
 	color: var(--body-color);
-	padding: 1rem 2.5rem;
-	margin-top: clamp(0.5rem, 3vw, 5rem);;
+	padding: 1rem 1rem;
+	margin-top: 0.5rem;
 	background-color: $secondary-02;
     border-radius: 1rem;
 }
@@ -75,32 +72,60 @@
 	transform: translateX(0.75rem);
 }
 
-@media screen and (max-width: 48.25em) {
-	.card {
-		flex-direction: column;
-	}
-	.card__body {
-		padding: 2.5rem;
-	}
-	.card__button {
-		margin-top: 1.3rem;
-	}
-    .articleImage {
-        flex: 1;
-        padding-left: 1rem;
-        padding-right: 1rem;
-    }
-    
-}
 
 @media screen and (max-width: 600px) {
 	.card {
 		flex-direction: column;
 	}
-	.card__body {
-		padding: 1rem !important;
+
+	.articleImage {
+        flex: 1;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+	.articleTitle{
+		font-family: 'Fjalla One', sans-serif;
+		font-size: 1.3rem;
+	}
+	.articleSubtitle {
+		font-size: 0.8rem;
 	}
 
+	.articleBody {
+		padding: 0.5rem;
+		font-size: 0.6rem;
+	}
+
+	.card__button {
+        display:block;
+		margin-top: 0;
+	}
+    
+}
+
+@media screen and (max-width: 380px) {
+	.card {
+		flex-direction: column;
+	}
+
+	.articleImage {
+        flex: 1;
+        padding-left: 0.3rem;
+        padding-right: 0.3rem;
+    }
+
+	.articleTitle{
+		font-family: 'Fjalla One', sans-serif;
+		font-size: 1.1rem;
+	}
+	.articleSubtitle {
+		font-size: 0.7rem;
+	}
+
+	.articleBody {
+		font-size: 0.5rem;
+	}
 
 	.card__button {
         display:block;

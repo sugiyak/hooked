@@ -10,16 +10,25 @@
     display: flex;
     justify-content: center;
     align-content: flex-end;
+    background-color: transparent;
+    perspective: 1000px;
   }
   
   .headerTitle{
     align-self: flex-end;
     height: auto;
     font-family: 'Fjalla One', sans-serif;
-    font-size: clamp(2.3rem, 10vw, 30rem);
+    font-size: 3rem;
     animation: animate 3s linear forwards;
     margin-right: 5px;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
+  }
+
+  @media screen and (max-width: 900px) {
+    .headerTitle{
+      justify-self: center;
+      font-size: 1.5rem;
+    }
   }
 
   @keyframes animate {
