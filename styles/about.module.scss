@@ -1,4 +1,4 @@
-@import 'variables';
+@use 'variables' as *;
 
 .aboutContainer {
     width: 100%;
@@ -27,8 +27,11 @@
     background-color: black;
     text-align: justify;
   }
-  @media screen and (min-width: 900px) {
-    .articleText {
-      padding: 0rem 25vw 5vw 25vw;
+
+  @media screen and (max-width: 900px) {
+    .aboutText {
+      padding: 2rem 8vw 4rem;
+      font-size: 0.75rem;
+      text-align: left;
     }
   }

@@ -1,4 +1,4 @@
-@import 'variables';
+@use 'variables' as *;
 
 html {
   font-size: 62.5%;
@@ -30,8 +30,4 @@ a {
 img {
   max-width: 100%;
   height: auto;
-}
-
-.articleDetailBody {
-  background-color: $primary-01 !important;
 }

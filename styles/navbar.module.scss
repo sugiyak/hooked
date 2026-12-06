@@ -1,4 +1,4 @@
-@import 'variables';
+@use 'variables' as *;
 
 .navbar {
   display: flex;
@@ -23,7 +23,7 @@
 }
 
 .navItem {
-  padding: 0 0.2rem;
+  padding: 0 0.5rem;
   a {
     color: $secondary-03;
     font-family: 'Fjalla One', sans-serif;

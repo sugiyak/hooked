@@ -11,10 +11,6 @@ const Footer: React.FC = () => {
           <ul className={styles.navList}>
             <li className={styles.navItem}><Link href="/"><span className={styles.link}>Home</span></Link></li>
             <li className={styles.navItem}><Link href="/about"><span className={styles.link}>About</span></Link></li>
-            <li className={styles.navItem}><Link href="#"><span className={styles.link}>Contact</span></Link></li>
-            <li className={styles.navItem}><Link href="#"><span className={styles.link}>Terms of Use</span></Link></li>
-            <li className={styles.navItem}><Link href="#"><span className={styles.link}>Privacy Policy</span></Link></li>
-            <li className={styles.navItem}><Link href="#"><span className={styles.link}>Cookie Policy</span></Link></li>
           </ul>
         </nav>
         <p className={styles.text}>

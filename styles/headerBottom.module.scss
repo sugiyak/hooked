@@ -1,4 +1,4 @@
-@import 'variables';
+@use 'variables' as *;
 
 .bottomFlexWrapper{
     box-sizing: border-box;
@@ -23,7 +23,7 @@
 }
 
 .doodle {
-    background-image: url(/images/landingFisherman.png);
+    background-image: url('../images/landingFisherman.png');
     background-size: contain;
     background-position: bottom left;
     background-repeat: no-repeat;
@@ -40,16 +40,10 @@
 
 
 @keyframes animate {
-  0% { 
+  0%, 90% {
     opacity: 0;
-    display: none;
-  }
-  90% { 
-    opacity: 0;
-    display: none;
   }
   100% {
     opacity: 1;
-    display:contents;
   }
 }

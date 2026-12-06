@@ -1,11 +1,11 @@
-@import 'variables';
+@use 'variables' as *;
 
 
 .headerContainer {
   height: 90vh;
   width: 100%;
   background-color: $primary-02;
-  background-image: url('/images/wave-haikei-b1.svg');
+  background-image: url('../images/wave-haikei-b1.svg');
   background-repeat: no-repeat;
   background-size: cover;
 

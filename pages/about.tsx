@@ -1,3 +1,4 @@
+import Head from 'next/head';
 import styles from '@/styles/about.module.scss';
 import Navbar from '@/components/navbar';
 import Footer from '@/components/footer';
@@ -6,6 +7,10 @@ export default function About() {
     
     return (
         <>
+            <Head>
+                <title>About | Hooked Magazine</title>
+                <meta name="viewport" content="width=device-width, initial-scale=1" />
+            </Head>
             <div className={styles.aboutContainer}>
             <Navbar/>                
                 <div className={styles.aboutText}>

@@ -1,35 +1,21 @@
 {
   "name": "hooked",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "build": "next build"
   },
   "dependencies": {
-    "@clerk/nextjs": "^4.31.8",
-    "@supabase/auth-helpers-nextjs": "^0.6.1",
-    "@supabase/auth-helpers-react": "^0.3.1",
-    "@supabase/auth-ui-react": "^0.3.6",
-    "@supabase/auth-ui-shared": "^0.1.6",
-    "@supabase/supabase-js": "^2.21.0",
-    "@types/node": "18.15.3",
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "18.0.11",
-    "eslint": "8.36.0",
-    "eslint-config-next": "^13.4.2",
-    "next": "^13.5.11",
-    "react": "^18.2.0",
-    "react-bootstrap-icons": "^1.10.2",
-    "react-dom": "^18.2.0",
-    "typescript": "5.0.2"
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@styled-jsx/plugin-sass": "^4.0.2",
-    "encoding": "^0.1.13",
-    "sass": "^1.61.0",
-    "supabase": "^2.115.0"
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "sass": "^1.108.2",
+    "typescript": "^5.9.3"
   }
 }

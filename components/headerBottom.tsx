@@ -1,9 +1,7 @@
 import styles from '@/styles/headerBottom.module.scss';
-import Image from 'next/image';
-import Link from 'next/link';
 
 
-function HeaderBottom(): JSX.Element {
+function HeaderBottom() {
   return (
     <div className={styles.bottomFlexWrapper}>
       <div className={styles.subText}>Your fishing inspirations</div>

@@ -1,4 +1,4 @@
-@import 'variables';
+@use 'variables' as *;
 
 .headerFlexbox{
     grid-column-start: 1;
@@ -18,17 +18,11 @@
     align-self: flex-end;
     height: auto;
     font-family: 'Fjalla One', sans-serif;
-    font-size: 3rem;
+    font-size: min(10vw, 9rem);
+    line-height: 1.2;
     animation: animate 3s linear forwards;
     margin-right: 5px;
     margin-bottom: 2rem;
-  }
-
-  @media screen and (max-width: 900px) {
-    .headerTitle{
-      justify-self: center;
-      font-size: 1.5rem;
-    }
   }
 
   @keyframes animate {

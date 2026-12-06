@@ -1,5 +1,6 @@
 // styles/footer.module.scss
-@import './variables';
+@use 'sass:color';
+@use 'variables' as *;
 
 .footer {
   background-color: $primary-01;
@@ -45,7 +46,7 @@
 
           &:hover,
           &:focus {
-            color: lighten($secondary-02, 15%);
+            color: color.adjust($secondary-02, $lightness: 15%);
           }
         }
       }

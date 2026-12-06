@@ -1,6 +1,6 @@
 import styles from '@/styles/headerTop.module.scss';
 
-function HeaderTop(): JSX.Element {
+function HeaderTop() {
   return (
 
     <div className={styles.headerFlexbox}>
