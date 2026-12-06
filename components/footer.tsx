@@ -10,6 +10,7 @@ const Footer: React.FC = () => {
         <nav className={styles.nav}>
           <ul className={styles.navList}>
             <li className={styles.navItem}><Link href="/"><span className={styles.link}>Home</span></Link></li>
+            <li className={styles.navItem}><Link href="/#stories"><span className={styles.link}>Stories</span></Link></li>
             <li className={styles.navItem}><Link href="/about"><span className={styles.link}>About</span></Link></li>
           </ul>
         </nav>

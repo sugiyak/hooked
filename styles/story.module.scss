@@ -1,0 +1,88 @@
+@use 'variables' as *;
+
+.story {
+  padding: 2rem 6vw 3rem;
+  background-color: $primary-01;
+  color: $secondary-03;
+}
+
+.header {
+  max-width: 1000px;
+  margin: 0 auto 1.5rem;
+  text-align: center;
+
+  h1 {
+    margin: 0.3rem 0 0.6rem;
+    font-family: 'Fjalla One', sans-serif;
+    font-size: clamp(1.4rem, 5vw, 2.6rem);
+    font-weight: normal;
+    line-height: 1.2;
+  }
+
+  p { margin: 0; }
+}
+
+.japanese { color: $primary-02; font-size: 0.9rem; font-weight: bold; }
+.subtitle { font-size: 0.8rem; }
+
+.image {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border: 2px solid $primary-02;
+  border-radius: 0.6rem;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.8rem 1.2rem;
+  max-width: 900px;
+  margin: 1.2rem auto 0;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid $primary-02;
+  font-size: 0.65rem;
+
+  dt { color: $primary-02; }
+  dd { margin: 0.1rem 0 0; }
+}
+
+.text {
+  max-width: 700px;
+  margin: 1.5rem auto 0;
+  font-size: 0.75rem;
+  line-height: 1.75;
+
+  p { margin: 0 0 1rem; }
+
+  h2 {
+    margin: 1.8rem 0 0.5rem;
+    color: $primary-02;
+    font-family: 'Fjalla One', sans-serif;
+    font-size: 1.1rem;
+    font-weight: normal;
+  }
+}
+
+.sources {
+  font-size: 0.6rem;
+
+  h2 { font-size: 0.8rem; }
+  ul { margin: 0; padding-left: 0.8rem; }
+  a { text-decoration: underline; overflow-wrap: anywhere; }
+}
+
+.next {
+  display: block;
+  max-width: 700px;
+  margin: 2rem auto 0;
+  padding: 0.8rem 1rem;
+  border-radius: 0.6rem;
+  background-color: $primary-02;
+  color: $primary-01;
+  font-family: 'Fjalla One', sans-serif;
+  font-size: 0.9rem;
+
+  span { display: block; font-family: inherit; font-size: 0.6rem; }
+}

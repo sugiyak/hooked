@@ -11,6 +11,11 @@ function Navbar() {
           </Link>
         </li>
         <li className={styles.navItem}>
+          <Link href="/#stories">
+            Stories
+          </Link>
+        </li>
+        <li className={styles.navItem}>
           <Link href="/about">
             About
           </Link>

@@ -1,0 +1,70 @@
+@use 'variables' as *;
+
+// Bands alternate: orange with black text, black with cream text and the picture on the right
+.band {
+  padding: 3rem 6vw;
+  background-color: $primary-02;
+  color: $primary-01;
+
+  &:nth-of-type(even) {
+    background-color: $primary-01;
+    color: $secondary-03;
+
+    .card { flex-direction: row-reverse; }
+    img { border: 2px solid $primary-02; }
+    .button { background-color: $primary-02; color: $primary-01; }
+  }
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  img {
+    flex: 1 1 50%;
+    min-width: 0;
+    width: 50%;
+    border-radius: 0.6rem;
+  }
+}
+
+.body {
+  flex: 1 1 50%;
+  font-size: 0.75rem;
+  line-height: 1.6;
+
+  h2 {
+    margin: 0 0 0.6rem;
+    font-family: 'Fjalla One', sans-serif;
+    font-size: 1.4rem;
+    font-weight: normal;
+    line-height: 1.25;
+  }
+
+  p { margin: 0 0 0.8rem; }
+  p.japanese { margin-bottom: 0.2rem; font-weight: bold; }
+}
+
+.button {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem;
+  background-color: $primary-01;
+  color: $secondary-03;
+
+  span { display: inline-block; transition: transform 0.25s; }
+  &:hover span { transform: translateX(0.3rem); }
+}
+
+@media screen and (max-width: 800px) {
+  .band { padding: 2rem 5vw; }
+
+  .card,
+  .band:nth-of-type(even) .card { flex-direction: column; gap: 1rem; }
+
+  .card img { width: 100%; }
+  .body h2 { font-size: 1.1rem; }
+}
